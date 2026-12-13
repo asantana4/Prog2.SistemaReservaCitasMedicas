@@ -1,0 +1,12 @@
+root = true
+
+# All files
+[*]
+indent_style = space
+
+[*.cs]
+guidelines = 80
+
+# Xml files
+[*.xml]
+indent_size = 2

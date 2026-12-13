@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Database/">
+    <File Path="Database/Script_Clinica_Citas.sql.sql" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Prog2.SistemaReservaCitasMedicas.Business/Prog2.SistemaReservaCitasMedicas.Business.csproj" Id="5eada92d-88e5-4013-a93f-018291161853" />
+    <Project Path="src/Prog2.SistemaReservaCitasMedicas.Core/Prog2.SistemaReservaCitasMedicas.Core.csproj" Id="266bd573-e4ed-4a26-9f38-6970c6378652" />
+    <Project Path="src/Prog2.SistemaReservaCitasMedicas.Data/Prog2.SistemaReservaCitasMedicas.Data.csproj" Id="1d3339d7-904b-4471-ae56-ae522129785e" />
+    <Project Path="src/Prog2.SistemaReservaCitasMedicas.UI/Prog2.SistemaReservaCitasMedicas.UI.csproj" Id="db8c3778-e07d-4513-9e0a-ea9ae378aa62" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
