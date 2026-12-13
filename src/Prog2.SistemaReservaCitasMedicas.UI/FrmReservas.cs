@@ -17,7 +17,7 @@ namespace Prog2.SistemaReservaCitasMedicas.UI
         private readonly ServicioService _servicioService;
         private readonly UsuarioService _usuarioService;
         private Dictionary<int, string> _nombresServicios;
-        private readonly EmailService _emailService = new EmailService()
+        private readonly EmailService _emailService = new EmailService();
 
         private List<Reserva> _listaReservas = new List<Reserva>();
         private List<Usuario> _listaUsuarios = new List<Usuario>();
